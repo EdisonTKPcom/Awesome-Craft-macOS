@@ -125,14 +125,14 @@ Tiling window managers, snap-to-edge resizers and a hotkey daemon for arranging 
 - [AeroSpace](https://github.com/nikitabobko/AeroSpace) - An i3-like tiling window manager for macOS, targeted at advanced users and developers. ![Stars](https://img.shields.io/github/stars/nikitabobko/AeroSpace?style=flat-square&label=%E2%AD%90)
 - [Amethyst](https://github.com/ianyh/Amethyst) - An automatic tiling window manager for macOS à la xmonad. ![Stars](https://img.shields.io/github/stars/ianyh/Amethyst?style=flat-square&label=%E2%AD%90)
 - [Rectangle](https://github.com/rxhanson/Rectangle) - Moves and resizes windows on macOS with keyboard shortcuts and snap areas. GitHub reports no standard SPDX licence; the licence file is MIT. ![Stars](https://img.shields.io/github/stars/rxhanson/Rectangle?style=flat-square&label=%E2%AD%90)
-- [skhd](https://github.com/koekeishiya/skhd) - A simple hotkey daemon for macOS. This snapshot last saw a push on 2025-12-09. ![Stars](https://img.shields.io/github/stars/koekeishiya/skhd?style=flat-square&label=%E2%AD%90)
+- [skhd](https://github.com/asmvik/skhd) - A simple hotkey daemon for macOS. This snapshot last saw a push on 2025-12-09. ![Stars](https://img.shields.io/github/stars/asmvik/skhd?style=flat-square&label=%E2%AD%90)
 - [yabai](https://github.com/asmvik/yabai) - A tiling window manager for macOS based on binary space partitioning. The koekeishiya/yabai path redirects here. ![Stars](https://img.shields.io/github/stars/asmvik/yabai?style=flat-square&label=%E2%AD%90)
 
 ## Menu bar and system UI
 
 Tools for managing menu bar icons, replacing the status bar, and watching system stats from the menu bar.
 
-- [Hidden Bar](https://github.com/dwarvesf/hidden) - An ultra-light macOS utility that helps hide menu bar icons. ![Stars](https://img.shields.io/github/stars/dwarvesf/hidden?style=flat-square&label=%E2%AD%90)
+- [Hidden Bar](https://github.com/consolelabs/hidden) - An ultra-light macOS utility that helps hide menu bar icons. ![Stars](https://img.shields.io/github/stars/consolelabs/hidden?style=flat-square&label=%E2%AD%90)
 - [Ice](https://github.com/jordanbaird/Ice) - A powerful menu bar manager for macOS. This snapshot last saw a push on 2025-09-20. ![Stars](https://img.shields.io/github/stars/jordanbaird/Ice?style=flat-square&label=%E2%AD%90)
 - [SketchyBar](https://github.com/FelixKratz/SketchyBar) - A highly flexible, customizable status bar replacement for macOS, aimed at people who like playing with shell scripts. ![Stars](https://img.shields.io/github/stars/FelixKratz/SketchyBar?style=flat-square&label=%E2%AD%90)
 - [Stats](https://github.com/exelban/stats) - A macOS system monitor in your menu bar. ![Stars](https://img.shields.io/github/stars/exelban/stats?style=flat-square&label=%E2%AD%90)
@@ -187,7 +187,7 @@ A macOS video player, a GIF converter, a screenshot tool and a screen recorder. 
 - [Flameshot](https://github.com/flameshot-org/flameshot) - Powerful yet simple-to-use screenshot software. ![Stars](https://img.shields.io/github/stars/flameshot-org/flameshot?style=flat-square&label=%E2%AD%90)
 - [Gifski](https://github.com/sindresorhus/Gifski) - A macOS app that converts videos to high-quality GIFs. ![Stars](https://img.shields.io/github/stars/sindresorhus/Gifski?style=flat-square&label=%E2%AD%90)
 - [IINA](https://github.com/iina/iina) - The modern video player for macOS. ![Stars](https://img.shields.io/github/stars/iina/iina?style=flat-square&label=%E2%AD%90)
-- [Kap](https://github.com/wulkano/Kap) - An open-source screen recorder built with web technology. This snapshot last saw a push on 2024-02-14. ![Stars](https://img.shields.io/github/stars/wulkano/Kap?style=flat-square&label=%E2%AD%90)
+- [Kap](https://github.com/wulkano/Kap) - An open-source screen recorder built with web technology. This snapshot last saw a push on 2024-02-14. Stale: last push 2024-11-12, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/wulkano/Kap?style=flat-square&label=%E2%AD%90)
 
 ## Virtualization and containers
 
@@ -196,7 +196,7 @@ Virtual machines and Linux container runtimes for Macs, including Apple Silicon 
 - [Colima](https://github.com/abiosoft/colima) - Container runtimes on macOS and Linux with minimal setup. ![Stars](https://img.shields.io/github/stars/abiosoft/colima?style=flat-square&label=%E2%AD%90)
 - [container](https://github.com/apple/container) - A tool for creating and running Linux containers as lightweight virtual machines on a Mac, written in Swift and optimized for Apple silicon. ![Stars](https://img.shields.io/github/stars/apple/container?style=flat-square&label=%E2%AD%90)
 - [Lima](https://github.com/lima-vm/lima) - Launches Linux virtual machines with automatic file sharing and port forwarding, with a focus on running containers. ![Stars](https://img.shields.io/github/stars/lima-vm/lima?style=flat-square&label=%E2%AD%90)
-- [Tart](https://github.com/cirruslabs/tart) - A tool for running macOS and Linux virtual machines on Apple Silicon, for use in CI and other automations. GitHub reports no standard SPDX licence; the licence is Functional Source License 1.1 with a later Apache-2.0 conversion (FSL-1.1-ALv2), which is not an OSI licence and restricts competing use. ![Stars](https://img.shields.io/github/stars/cirruslabs/tart?style=flat-square&label=%E2%AD%90)
+- [Tart](https://github.com/openai/tart) - A tool for running macOS and Linux virtual machines on Apple Silicon, for use in CI and other automations. GitHub reports no standard SPDX licence; the licence is Functional Source License 1.1 with a later Apache-2.0 conversion (FSL-1.1-ALv2), which is not an OSI licence and restricts competing use. ![Stars](https://img.shields.io/github/stars/openai/tart?style=flat-square&label=%E2%AD%90)
 - [UTM](https://github.com/utmapp/UTM) - A tool for running virtual machines on iOS and macOS. ![Stars](https://img.shields.io/github/stars/utmapp/UTM?style=flat-square&label=%E2%AD%90)
 - [VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - A virtual machine app for virtualizing macOS 12 and later on Apple Silicon. ![Stars](https://img.shields.io/github/stars/insidegui/VirtualBuddy?style=flat-square&label=%E2%AD%90)
 
@@ -219,7 +219,7 @@ macOS firewall, persistence and webcam monitors, a binary authorization system, 
 - [KnockKnock](https://github.com/objective-see/KnockKnock) - A macOS tool, described in the README as like AutoRuns but for macOS, for inspecting persistently installed software. ![Stars](https://img.shields.io/github/stars/objective-see/KnockKnock?style=flat-square&label=%E2%AD%90)
 - [LuLu](https://github.com/objective-see/LuLu) - A free, open-source macOS firewall. ![Stars](https://img.shields.io/github/stars/objective-see/LuLu?style=flat-square&label=%E2%AD%90)
 - [macOS Security and Privacy Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide) - A community guide to securing and improving privacy on macOS. ![Stars](https://img.shields.io/github/stars/drduh/macOS-Security-and-Privacy-Guide?style=flat-square&label=%E2%AD%90)
-- [OverSight](https://github.com/objective-see/OverSight) - Monitors a Mac's microphone and webcam, alerting the user when the internal mic or camera is activated. This snapshot last saw a push on 2024-09-24. ![Stars](https://img.shields.io/github/stars/objective-see/OverSight?style=flat-square&label=%E2%AD%90)
+- [OverSight](https://github.com/objective-see/OverSight) - Monitors a Mac's microphone and webcam, alerting the user when the internal mic or camera is activated. This snapshot last saw a push on 2024-09-24. Stale: last push 2024-09-24, more than 12 months before 2026-11-30. ![Stars](https://img.shields.io/github/stars/objective-see/OverSight?style=flat-square&label=%E2%AD%90)
 - [Santa](https://github.com/northpolesec/santa) - A binary and file access authorization system for macOS. This is the actively maintained continuation of the project formerly maintained at google/santa; the original README says Google stopped maintaining Santa in 2025. ![Stars](https://img.shields.io/github/stars/northpolesec/santa?style=flat-square&label=%E2%AD%90)
 
 ## Related lists
